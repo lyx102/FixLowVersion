@@ -6,3 +6,7 @@
 - 选择要修复进程
 - 点击开始修复，显示修改成功后，先扫码然后取消登录，再次扫码确认登录即可
 - 遇到问题可联系Q：1332356386
+
+## 使用说明
+如果工具对您有帮助，可以考虑请我喝杯咖啡么~  haha
+<img width="509" height="509" alt="zan0" src="https://github.com/user-attachments/assets/0123bba6-cfa6-4a65-aaa6-7001fdf327f8" />
