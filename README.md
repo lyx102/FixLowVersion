@@ -9,6 +9,6 @@
 
 ## 赞赏
 如果工具对您有帮助，可以考虑请我喝杯咖啡么~ haha
-<p align="center">
+<p align="left">
   <img width="200" alt="zan0" src="https://github.com/user-attachments/assets/0123bba6-cfa6-4a65-aaa6-7001fdf327f8" />
 </p>
